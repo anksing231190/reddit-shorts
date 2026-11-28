@@ -1,0 +1,101 @@
+{
+ "post_title": "AITA for unplugging my neighbor's 14-foot inflatable Santa after I found out it's been running off my outdoor outlet for three Christmases?",
+ "username": "santa_on_my_meter",
+ "narrator": {
+  "gender": "male",
+  "age": 58
+ },
+ "body": "I (58M) have lived next to the same neighbor (44M) for six years. He's friendly enough. Every December he goes all out: lights on every edge of the roof, reindeer on the lawn, and a fourteen-foot inflatable Santa that waves. The kids on our street love it. So did I, honestly.\n\nLast week I was clearing leaves out of my hedge and found an orange extension cord running through it. It went from the outlet on the side of my garage, under the hedge, across his lawn, and into the giant Santa. I'd never noticed it, because the outlet is behind my recycling bins and I barely use it.\n\nI pulled up my old electric bills. Every December for the last three years, my bill jumped by about seventy dollars, and every January it dropped back down. I always blamed the space heater in my wife's sewing room. Seventy times three is two hundred and ten dollars.\n\nI thought about knocking on his door right away, but I wanted to be sure first, so I checked the meter with everything at my house switched off. It was still spinning. I unplugged it. That night the Santa slowly deflated onto his lawn, face first, which I'll admit looked pretty bad. The next morning he knocked on my door, upset, saying someone had sabotaged his display. I showed him the cord and the outlet. He said, and this is the part that got me, \"Oh, I figured you wouldn't mind, it's Christmas.\" He said the outlet on his own garage trips the breaker if he plugs in too much.\n\nI asked why he never asked me. He said it was \"basically nothing\" and that I was being a Grinch over a few bucks. So I printed the three December bills, highlighted the jumps, and left them in an envelope in his mailbox with a note: \"Merry Christmas. Two hundred and ten dollars, or move the Santa.\" I didn't put it in his mailbox to be rude. I just didn't want another argument on the porch.\n\nNow his wife has told half the street that I made their kids cry by \"killing Santa.\" A neighbor across the road told me it's a holiday tradition and I'm ruining it over pocket change. Another neighbor quietly told me to check my own outlets, because she found a cord of his in her yard two years ago.\n\nHe hasn't paid. The Santa is now plugged into his own garage, and every few nights the whole display goes dark because his breaker trips. Kids walking by ask why Santa is lying down. I feel bad about that part. But it's my electricity, and nobody asked me.",
+ "premise": "Neighbor secretly powered a 14-foot inflatable Santa from narrator's garage outlet for three Decembers; narrator unplugged it and left $210 of highlighted bills in his mailbox",
+ "closing": "So, am I the a-hole for unplugging the Santa and sending the bill? Tell me in the comments.",
+ "youtube": {
+  "title": "Who Pays for the Christmas Lights?",
+  "description": "My neighbor ran an extension cord through my hedge to power his giant inflatable Santa off my outlet for three Christmases. Was I wrong to unplug it and leave him a $210 electric bill? Christmas lights neighbor drama: is he stealing electricity?\n\nWhat's your verdict: NTA or YTA? Comment below.\n\nOriginal fiction written for this channel in the style of AITA posts. Gameplay footage is from an original runner game made for this channel.\n\n#aita #redditstories #storytime #shorts",
+  "tags": [
+   "aita",
+   "neighbor drama",
+   "christmas",
+   "electric bill",
+   "inflatable santa",
+   "reddit stories",
+   "story time",
+   "holiday drama",
+   "am i the a-hole",
+   "storytime",
+   "shorts"
+  ]
+ },
+ "review": {
+  "words": 449,
+  "title_panel": [
+   {
+    "title": "Who Pays for the Christmas Lights?",
+    "chars": 34,
+    "score": 98,
+    "issues": [
+     [
+      "no-number",
+      "no number, date or name - the most reliable single fix"
+     ]
+    ],
+    "good": [
+     "34 characters, inside the 60-character desktop cut",
+     "open question in the title",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 9
+   },
+   {
+    "title": "I Found an Extension Cord in My Hedge",
+    "chars": 37,
+    "score": 94,
+    "issues": [
+     [
+      "no-number",
+      "no number, date or name - the most reliable single fix"
+     ]
+    ],
+    "good": [
+     "37 characters, inside the 60-character desktop cut",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 1
+   },
+   {
+    "title": "I Sent My Neighbor a $210 Santa Bill",
+    "chars": 36,
+    "score": 94,
+    "issues": [
+     [
+      "duplicate",
+      "thumbnail repeats the title on santa - the thumbnail should say what the title does not"
+     ]
+    ],
+    "good": [
+     "36 characters, inside the 60-character desktop cut",
+     "carries a concrete figure (210)"
+    ],
+    "writer_rank": 4
+   }
+  ],
+  "hook_panel": [
+   {
+    "hook": "AITA for unplugging my neighbor's 14-foot inflatable Santa after I found out it's been running off my outdoor outlet for three Christmases?",
+    "verdict": 44
+   },
+   {
+    "hook": "AITA for leaving my neighbor a $210 electric bill for the giant inflatable Santa plugged into my house?",
+    "verdict": 42
+   },
+   {
+    "hook": "WIBTA if I cut the extension cord my neighbor ran through my hedge to power his 14-foot Santa?",
+    "verdict": 43
+   }
+  ],
+  "search_queries": [
+   "neighbor stealing electricity",
+   "inflatable santa neighbor",
+   "christmas lights neighbor drama"
+  ]
+ }
+}
