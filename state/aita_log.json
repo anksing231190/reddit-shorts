@@ -248,5 +248,45 @@
   "date": "2026-12-04",
   "post_title": "AITA for taking back my car keys from my 17-year-old stepson after a $95 parking ticket he hid from me?",
   "premise": "Teenage stepson kept returning narrator's car on empty and hid a $95 overdue parking ticket in the glovebox; narrator took back the keys until he paid ~$170; wife says he's harsh because it's not his son"
+ },
+ {
+  "date": "2026-12-05",
+  "file": "scripts/2026-12-05/01.json",
+  "title": null,
+  "premise": "Cousin missed the ticket sale and demanded narrator's $180 concert ticket, saying she only liked the band 'ironically'; aunt pressured her; narrator kept it after a passive-aggressive post",
+  "narrator": {
+   "gender": "female",
+   "age": 24
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "file": "scripts/2026-12-05/02.json",
+  "title": null,
+  "premise": "At a new team's monthly self-paid dinner, coworkers ordered steaks, seafood and wine; team lead split $900 evenly; narrator paid $30 for his $16 pasta; team chat mocked him for counting pennies",
+  "narrator": {
+   "gender": "male",
+   "age": 31
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "file": "scripts/2026-12-05/03.json",
+  "title": null,
+  "premise": "While the narrator was in hospital after giving birth, her mother-in-law used the spare key to repaint her hand-made sage nursery yellow and replace the curtains; narrator took the key back",
+  "narrator": {
+   "gender": "female",
+   "age": 32
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "file": "scripts/2026-12-05/04.json",
+  "title": null,
+  "premise": "Neighbor without a car relied on narrator for late-night vet trips; ignored advice to call his vet for three days; at 2 a.m. narrator sent him a pet-taxi number and offered money instead of driving",
+  "narrator": {
+   "gender": "male",
+   "age": 52
+  }
  }
 ]
