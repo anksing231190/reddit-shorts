@@ -251,42 +251,22 @@
  },
  {
   "date": "2026-12-05",
-  "file": "scripts/2026-12-05/01.json",
-  "title": null,
-  "premise": "Cousin missed the ticket sale and demanded narrator's $180 concert ticket, saying she only liked the band 'ironically'; aunt pressured her; narrator kept it after a passive-aggressive post",
-  "narrator": {
-   "gender": "female",
-   "age": 24
-  }
+  "post_title": "AITA for refusing to give my cousin my concert ticket after she said I 'only like the band ironically'?",
+  "premise": "Cousin missed the ticket sale and demanded narrator's $180 concert ticket, saying she only liked the band 'ironically'; aunt pressured her; narrator kept it after a passive-aggressive post"
  },
  {
   "date": "2026-12-05",
-  "file": "scripts/2026-12-05/02.json",
-  "title": null,
-  "premise": "At a new team's monthly self-paid dinner, coworkers ordered steaks, seafood and wine; team lead split $900 evenly; narrator paid $30 for his $16 pasta; team chat mocked him for counting pennies",
-  "narrator": {
-   "gender": "male",
-   "age": 31
-  }
+  "post_title": "AITA for refusing to split the restaurant bill evenly after my coworkers ordered $80 steaks and I had a $16 pasta?",
+  "premise": "At a new team's monthly self-paid dinner, coworkers ordered steaks, seafood and wine; team lead split $900 evenly; narrator paid $30 for his $16 pasta; team chat mocked him for counting pennies"
  },
  {
   "date": "2026-12-05",
-  "file": "scripts/2026-12-05/03.json",
-  "title": null,
-  "premise": "While the narrator was in hospital after giving birth, her mother-in-law used the spare key to repaint her hand-made sage nursery yellow and replace the curtains; narrator took the key back",
-  "narrator": {
-   "gender": "female",
-   "age": 32
-  }
+  "post_title": "AITA for refusing to let my mother-in-law redecorate my nursery while I was in the hospital having my baby?",
+  "premise": "While the narrator was in hospital after giving birth, her mother-in-law used the spare key to repaint her hand-made sage nursery yellow and replace the curtains; narrator took the key back"
  },
  {
   "date": "2026-12-05",
-  "file": "scripts/2026-12-05/04.json",
-  "title": null,
-  "premise": "Neighbor without a car relied on narrator for late-night vet trips; ignored advice to call his vet for three days; at 2 a.m. narrator sent him a pet-taxi number and offered money instead of driving",
-  "narrator": {
-   "gender": "male",
-   "age": 52
-  }
+  "post_title": "AITA for refusing to drive my friend's dog to the vet at 2 a.m. after he ignored my advice for three days?",
+  "premise": "Neighbor without a car relied on narrator for late-night vet trips; ignored advice to call his vet for three days; at 2 a.m. narrator sent him a pet-taxi number and offered money instead of driving"
  }
 ]
