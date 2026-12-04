@@ -1,0 +1,97 @@
+{
+ "post_title": "AITA for charging my sister for babysitting after she told her friends I 'don't really work'?",
+ "username": "i_do_have_a_job",
+ "narrator": {
+  "gender": "male",
+  "age": 29
+ },
+ "body": "I (29M) work from home as a software tester for a company in another time zone. My hours are mostly afternoons and evenings. My sister (34F) has two kids, ages five and seven, and lives about ten minutes away.\n\nWhen she went back to work last year, she asked if I could pick the kids up from school two days a week and watch them until she got home. I said yes. I love my niece and nephew, and I could make it work by starting my shift a little later.\n\nTwo days became four. Sometimes five. Pickups turned into dinner, homework and baths. When she started dating someone, she'd text me at the last minute to keep them \"a couple more hours,\" which often meant until ten at night. I started working late into the night to make up for it.\n\nI never asked for money. She's my sister, and I wanted to help.\n\nThen, at her birthday party last weekend, I overheard her talking to her friends. One of them asked who watched the kids. My sister laughed and said, \"Oh, my brother. He doesn't really work, he just sits on his laptop at home, so it's basically free.\" Her friends laughed. One said, \"Must be nice.\"\n\nI was standing about five feet away. My sister saw me and just shrugged.\n\nI went home and added it up. In the last three months, I'd watched the kids for about a hundred and forty hours. Local babysitters charge around fifteen dollars an hour. I wrote it all down, every date and time from my calendar, and sent it to her with a message saying that since my job isn't real, I figured she wouldn't mind paying for the time I was actually working: two thousand one hundred dollars.\n\nI also told her that from now on, I could do two afternoons a week, for free, as originally agreed, and anything more would be paid.\n\nShe called me furious. She said family doesn't send invoices, that I was humiliating her, and that she can't afford a babysitter, which is why she asked me. She said she was joking at the party.\n\nMy mom says the bill was petty, but that my sister was wrong to say what she said. My brother-in-law actually texted me and apologized, and said he didn't know it was four or five days a week.\n\nI don't expect her to pay the whole bill. Honestly, it was mostly to make a point. But I'm tired of being treated like I have nothing better to do.",
+ "premise": "Remote-worker brother went from 2 to 4-5 days a week of unpaid after-school childcare; overheard sister tell party guests he doesn't really work so it's basically free; he sent her a $2,100 itemized bill and cut back to 2 free afternoons",
+ "closing": "So, am I the a-hole for sending the bill? Tell me in the comments.",
+ "youtube": {
+  "title": "140 Hours of Free Babysitting",
+  "description": "My family thinks I don't work because I work from home, and my sister told her friends my babysitting is basically free after I watched her kids up to five days a week. AITA for charging my sister for babysitting?\n\nWhat's your verdict: NTA or YTA? Comment below.\n\nOriginal fiction written for this channel in the style of AITA posts. Gameplay footage is from an original runner game made for this channel.\n\n#aita #redditstories #storytime #shorts",
+  "tags": [
+   "aita",
+   "babysitting",
+   "sister",
+   "work from home",
+   "free childcare",
+   "reddit stories",
+   "story time",
+   "family drama",
+   "am i the a-hole",
+   "storytime",
+   "shorts"
+  ]
+ },
+ "review": {
+  "words": 429,
+  "title_panel": [
+   {
+    "title": "140 Hours of Free Babysitting",
+    "chars": 29,
+    "score": 100,
+    "issues": [],
+    "good": [
+     "29 characters, inside the 60-character desktop cut",
+     "carries a concrete figure (140)",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 2
+   },
+   {
+    "title": "Family Doesn't Send Invoices?",
+    "chars": 29,
+    "score": 98,
+    "issues": [
+     [
+      "no-number",
+      "no number, date or name - the most reliable single fix"
+     ]
+    ],
+    "good": [
+     "29 characters, inside the 60-character desktop cut",
+     "open question in the title",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 4
+   },
+   {
+    "title": "My Sister Said I Don't Really Work",
+    "chars": 34,
+    "score": 94,
+    "issues": [
+     [
+      "no-number",
+      "no number, date or name - the most reliable single fix"
+     ]
+    ],
+    "good": [
+     "34 characters, inside the 60-character desktop cut",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 0
+   }
+  ],
+  "hook_panel": [
+   {
+    "hook": "AITA for charging my sister for babysitting after she told her friends I 'don't really work'?",
+    "verdict": 36
+   },
+   {
+    "hook": "WIBTA if I stop watching my sister's kids for free after she keeps saying I don't have a real job?",
+    "verdict": 42
+   },
+   {
+    "hook": "AITA for sending my sister a babysitting bill after she called my remote job 'basically unemployed' at her party?",
+    "verdict": 36
+   }
+  ],
+  "search_queries": [
+   "charging sister for babysitting",
+   "family thinks I don't work from home",
+   "aita babysitting"
+  ]
+ }
+}
