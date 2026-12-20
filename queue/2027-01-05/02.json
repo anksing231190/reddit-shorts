@@ -1,0 +1,93 @@
+{
+ "post_title": "AITA for charging my sister $15 an hour to babysit after she charged me $25 a day to watch my dog?",
+ "username": "invoice_for_invoice",
+ "narrator": {
+  "gender": "female",
+  "age": 34
+ },
+ "body": "I (34F) live about ten minutes from my younger sister (31F). She has three-year-old twins. I don't have kids, but I have a senior dog named Pepper, who's thirteen and very calm. She mostly sleeps.\n\nFor the last two years, I've babysat the twins about twice a month, usually on Friday nights so my sister and her husband can go out. I love my niece and nephew. I've never asked for anything. Usually I bring dinner.\n\nIn October, I had to travel for work for four days. My usual dog sitter was sick, so I asked my sister if Pepper could stay with them. She said yes.\n\nWhen I got back, I picked Pepper up, thanked my sister and gave her a bottle of wine. Two days later, I got a payment request through an app. It was for $100. The note said, \"Pepper sitting, 4 days at $25/day, friends and family rate!\"\n\nI was surprised, but I paid it. I figured maybe money was tight, and maybe the twins had made it harder than I'd thought.\n\nThen, three weeks later, she asked me to babysit on a Friday night, like normal. I said yes. They went out from six until midnight.\n\nThe next morning, I sent her a payment request. It was for $90. The note said, \"Babysitting, 6 hours at $15/hour, friends and family rate!\"\n\nI thought it was a little funny, honestly. I wasn't trying to start a fight. I just wanted her to see how it felt.\n\nShe called me, very upset. She said babysitting your own niece and nephew is \"what aunts do,\" and that charging her was \"disgusting.\" She said watching a dog is \"different,\" because she had to walk Pepper and give her pills, and Pepper had an accident on the rug.\n\nI said watching two toddlers for six hours is also work. I gave them dinner, baths and read eleven bedtime stories.\n\nShe said she'd assumed the money for Pepper was obvious, because it's \"a service.\" I asked why babysitting isn't.\n\nOur mom got involved. She said we're both being ridiculous. She thinks I should cancel the request and my sister should refund me, and we should all go back to doing favors.\n\nMy sister refused to refund me. She said she \"earned\" that money. She still hasn't paid my request, and she's asked a neighbor to babysit next Friday instead.\n\nI miss the twins. But I can't stop thinking that she only remembered family favors are free when it was her turn.",
+ "premise": "Narrator babysat her sister's toddler twins free twice a month for two years; sister billed her $100 through a payment app for watching her senior dog for four days; narrator then billed $90 for the next babysitting night and sister calls it disgusting",
+ "closing": "So, am I the a-hole for charging my sister? Tell me in the comments.",
+ "youtube": {
+  "title": "$25 a Day for My Senior Dog",
+  "description": "My sister charged me $25 a day to watch my dog, after two years of free babysitting from me. So I charged my sister for babysitting her twins, and now she says it's disgusting.\n\nWhat's your verdict: NTA or YTA? Comment below.\n\nOriginal fiction written for this channel in the style of AITA posts. Gameplay footage is from an original runner game made for this channel.\n\n#aita #redditstories #storytime #shorts",
+  "tags": [
+   "aita",
+   "sister",
+   "babysitting",
+   "dog sitting",
+   "aunt",
+   "family",
+   "reddit stories",
+   "family drama",
+   "am i the a-hole",
+   "storytime",
+   "shorts"
+  ]
+ },
+ "review": {
+  "words": 421,
+  "title_panel": [
+   {
+    "title": "$25 a Day for My Senior Dog",
+    "chars": 27,
+    "score": 100,
+    "issues": [],
+    "good": [
+     "27 characters, inside the 60-character desktop cut",
+     "carries a concrete figure (25)",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 2
+   },
+   {
+    "title": "Eleven Bedtime Stories, $90",
+    "chars": 27,
+    "score": 100,
+    "issues": [],
+    "good": [
+     "27 characters, inside the 60-character desktop cut",
+     "carries a concrete figure (90)",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 6
+   },
+   {
+    "title": "Babysitting Is What Aunts Do?",
+    "chars": 29,
+    "score": 98,
+    "issues": [
+     [
+      "no-number",
+      "no number, date or name - the most reliable single fix"
+     ]
+    ],
+    "good": [
+     "29 characters, inside the 60-character desktop cut",
+     "open question in the title",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 3
+   }
+  ],
+  "hook_panel": [
+   {
+    "hook": "AITA for charging my sister $15 an hour to babysit after she charged me $25 a day to watch my dog?",
+    "verdict": 44
+   },
+   {
+    "hook": "AITA for sending my sister an invoice for babysitting her twins, using the same app she used to bill me for my dog?",
+    "verdict": 36
+   },
+   {
+    "hook": "WIBTA if I kept charging my sister for babysitting until she stops charging me?",
+    "verdict": 38
+   }
+  ],
+  "search_queries": [
+   "sister charged me for dog sitting",
+   "charging family for babysitting",
+   "sister babysitting money"
+  ]
+ }
+}

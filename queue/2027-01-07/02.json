@@ -1,0 +1,96 @@
+{
+ "post_title": "AITA for reporting a classmate who sold my handwritten notes for $15 a set without asking me?",
+ "username": "notes_not_for_sale",
+ "narrator": {
+  "gender": "female",
+  "age": 22
+ },
+ "body": "I (22F) am a third-year biology student. I'm known in my classes for taking really good notes. I write everything by hand, then rewrite it neatly at home with color coding and little diagrams. It takes me about two hours a week per class. It's how I study.\n\nSince first year, I've shared my notes with friends for free. I'd send them photos or scans before exams. I like helping, and it's made me some good friends.\n\nThis semester, a classmate (21F) asked to join our study group. She was friendly and always thanked me for the notes. She asked for them every week, not just before exams. I didn't mind.\n\nTwo weeks ago, a guy from another section messaged me. He said, \"Your notes are amazing, worth every cent.\" I was confused. I asked what he meant.\n\nHe sent me a link to a student notes website. My classmate had an account there. She'd uploaded scans of my notes for three of our classes, with my handwriting and diagrams, under her username. She was charging $15 per set. Her page said she'd sold over 140 sets this semester.\n\nThat's more than $2,000.\n\nI messaged her and asked her to take them down. She said the site was \"for everyone\" and that I'd shared the notes freely, so she didn't think I'd care. She said she'd only been \"organizing and uploading\" them, which takes work too.\n\nI said she'd taken my work and sold it without asking. She said I should be flattered that people liked them so much.\n\nI reported the uploads to the website as stolen. They removed them in a day. I also emailed my professor, because the university has a rule against selling course materials, and I was worried I'd get in trouble if someone found my handwriting being sold.\n\nThe professor contacted the academic office, and now my classmate is under review. She could lose her scholarship.\n\nShe texted me last night, crying. She said she was using the money to pay her rent because her parents can't help her, and that I'd ruined her life over \"some notes.\"\n\nI didn't know about her rent. I feel terrible about the scholarship part. I only wanted the notes taken down.\n\nMy study group is split. Some think I went too far by telling the professor. Others think she knew exactly what she was doing.\n\nI've stopped sharing my notes with anyone for now, even my closest friends. That makes me sad, because I really liked helping people.",
+ "premise": "Biology student's color-coded handwritten notes, shared free with her study group, were sold by a classmate on a notes website for $15 a set (140+ sets); narrator reports it and tells her professor; classmate's scholarship is under review and she says she needed rent money",
+ "closing": "So, am I the a-hole for reporting her? Tell me in the comments.",
+ "youtube": {
+  "title": "140 Sets of My Handwriting Sold",
+  "description": "A classmate has been selling my lecture notes online for $15 a set, after I shared them with her for free. I reported it, and now she says I ruined her life.\n\nWhat's your verdict: NTA or YTA? Comment below.\n\nOriginal fiction written for this channel in the style of AITA posts. Gameplay footage is from an original runner game made for this channel.\n\n#aita #redditstories #storytime #shorts",
+  "tags": [
+   "aita",
+   "college",
+   "lecture notes",
+   "classmate",
+   "study group",
+   "university",
+   "reddit stories",
+   "storytime",
+   "am i the a-hole",
+   "shorts"
+  ]
+ },
+ "review": {
+  "words": 421,
+  "title_panel": [
+   {
+    "title": "140 Sets of My Handwriting Sold",
+    "chars": 31,
+    "score": 100,
+    "issues": [],
+    "good": [
+     "31 characters, inside the 60-character desktop cut",
+     "carries a concrete figure (140)",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 1
+   },
+   {
+    "title": "Did I Go Too Far Telling the Professor?",
+    "chars": 39,
+    "score": 98,
+    "issues": [
+     [
+      "no-number",
+      "no number, date or name - the most reliable single fix"
+     ]
+    ],
+    "good": [
+     "39 characters, inside the 60-character desktop cut",
+     "open question in the title",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 7
+   },
+   {
+    "title": "She Sold My Lecture Notes for $15 a Set",
+    "chars": 39,
+    "score": 94,
+    "issues": [
+     [
+      "duplicate",
+      "thumbnail repeats the title on notes - the thumbnail should say what the title does not"
+     ]
+    ],
+    "good": [
+     "39 characters, inside the 60-character desktop cut",
+     "carries a concrete figure (15)"
+    ],
+    "writer_rank": 0
+   }
+  ],
+  "hook_panel": [
+   {
+    "hook": "AITA for reporting a classmate who sold my handwritten notes for $15 a set without asking me?",
+    "verdict": 42
+   },
+   {
+    "hook": "AITA for refusing to share my lecture notes with a classmate after I found out she's been selling them online?",
+    "verdict": 36
+   },
+   {
+    "hook": "WIBTA if I asked for a cut of the money she made selling my notes?",
+    "verdict": 36
+   }
+  ],
+  "search_queries": [
+   "classmate selling my notes",
+   "selling lecture notes online",
+   "stolen class notes"
+  ]
+ }
+}

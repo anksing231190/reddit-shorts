@@ -1,0 +1,102 @@
+{
+ "post_title": "AITA for making my sister pay back the $340 her son spent on my game account without asking?",
+ "username": "uncle_with_a_receipt",
+ "narrator": {
+  "gender": "male",
+  "age": 40
+ },
+ "body": "I (40M) live alone and have a nice gaming setup in my spare room. My sister (36F) and her son (11M) come over most Sundays. My nephew loves playing on my console, and I love having him. It's become our thing.\n\nMy account has my card saved, because I buy games now and then. I never thought about it. My nephew always played the free games, and I never gave him the password for purchases.\n\nTwo weeks ago, I checked my bank statement and saw eleven charges from the game store over three Sundays. They added up to $340. Every one was for in-game coins in a soccer game I don't even play.\n\nI asked my nephew about it, gently. He went red and said his friends all had the special players, and he thought the coins were \"pretend money.\" When I asked how he got past the purchase screen, he said he watched me type my PIN once and remembered it.\n\nI believe he didn't understand how much money it was. He's eleven. But he also clearly knew he was doing something sneaky, because he deleted the purchase emails from my inbox on my laptop.\n\nI told my sister. I asked her to help me get the money back, either by paying it or by having him work some of it off.\n\nShe said I should \"eat the cost\" because it was my fault for saving my card and letting him use my console. She said $340 is nothing to me because I don't have kids.\n\nI said it's not nothing. And I said that deleting emails isn't an accident.\n\nI contacted the game store, and they refunded $120, but said the rest was outside their refund window. So I'm out $220.\n\nI suggested a plan. My nephew could help me with yard work and car washing on Sundays for $10 an hour until it's paid off. He'd still get to play games after. I thought that was fair, and maybe even a good lesson.\n\nMy sister said that was \"child labor\" and that I was humiliating her son. She hasn't brought him over for two Sundays.\n\nMy mom thinks I should forgive the money and focus on the relationship. My best friend says if I let it go, my nephew learns that stealing from family has no consequences.\n\nI changed my PIN and removed my card. I miss my nephew. I don't want him to think I'm angry at him. But I also don't want my sister to teach him that this was my fault.",
+ "premise": "11-year-old nephew memorized his uncle's PIN and spent $340 on soccer-game coins over three Sundays, deleting the receipt emails; sister says the uncle should eat the cost; he proposes $10/hour yard work and she calls it child labor",
+ "closing": "So, am I the a-hole for asking for the money back? Tell me in the comments.",
+ "youtube": {
+  "title": "Child Labor or a Fair Lesson?",
+  "description": "My 11-year-old nephew spent $340 on in-game coins using my card, then deleted the receipts. My sister says I should eat the cost, and she called my pay-it-back plan child labor.\n\nWhat's your verdict: NTA or YTA? Comment below.\n\nOriginal fiction written for this channel in the style of AITA posts. Gameplay footage is from an original runner game made for this channel.\n\n#aita #redditstories #storytime #shorts",
+  "tags": [
+   "aita",
+   "nephew",
+   "video games",
+   "in-game purchases",
+   "sister",
+   "uncle",
+   "reddit stories",
+   "family drama",
+   "am i the a-hole",
+   "storytime",
+   "shorts"
+  ]
+ },
+ "review": {
+  "words": 427,
+  "title_panel": [
+   {
+    "title": "Child Labor or a Fair Lesson?",
+    "chars": 29,
+    "score": 98,
+    "issues": [
+     [
+      "no-number",
+      "no number, date or name - the most reliable single fix"
+     ]
+    ],
+    "good": [
+     "29 characters, inside the 60-character desktop cut",
+     "open question in the title",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 5
+   },
+   {
+    "title": "Should I Just Forgive the Money?",
+    "chars": 32,
+    "score": 98,
+    "issues": [
+     [
+      "no-number",
+      "no number, date or name - the most reliable single fix"
+     ]
+    ],
+    "good": [
+     "32 characters, inside the 60-character desktop cut",
+     "open question in the title",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 8
+   },
+   {
+    "title": "My Nephew Spent $340 on Game Coins",
+    "chars": 34,
+    "score": 94,
+    "issues": [
+     [
+      "duplicate",
+      "thumbnail repeats the title on 340, coins - the thumbnail should say what the title does not"
+     ]
+    ],
+    "good": [
+     "34 characters, inside the 60-character desktop cut",
+     "carries a concrete figure (340)"
+    ],
+    "writer_rank": 0
+   }
+  ],
+  "hook_panel": [
+   {
+    "hook": "AITA for making my sister pay back the $340 her son spent on my game account without asking?",
+    "verdict": 40
+   },
+   {
+    "hook": "AITA for changing my console password after my nephew bought $340 of game coins on my card?",
+    "verdict": 40
+   },
+   {
+    "hook": "WIBTA if I banned my nephew from my gaming setup until the money is paid back?",
+    "verdict": 38
+   }
+  ],
+  "search_queries": [
+   "nephew spent money on game",
+   "kid in-game purchases my card",
+   "sister won't pay back"
+  ]
+ }
+}

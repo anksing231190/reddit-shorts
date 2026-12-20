@@ -1,0 +1,99 @@
+{
+ "post_title": "AITA for refusing to give up our band's name after the guitarist who quit five years ago said it was his idea?",
+ "username": "name_on_the_drum_kit",
+ "narrator": {
+  "gender": "male",
+  "age": 33
+ },
+ "body": "I (33M) play drums in a local band. We play weddings, bars and the occasional small festival. It's not our main job, but it's a big part of our lives. We make about $600 a gig, split four ways.\n\nThe band started eleven years ago with me, my friend (34M) on guitar and two other guys. The name came from an inside joke at a pizza place where we used to practice. Honestly, I couldn't tell you exactly who said it first. We were all laughing.\n\nFive years ago, the guitarist quit. He said he was tired of \"playing other people's songs at weddings\" and wanted to do his own music. There was no fight. We wished him well, found a new guitarist and kept going. We've built most of our reputation since then. We have a website, a social media page with about 6,000 followers and a steady list of bookings.\n\nTwo months ago, the old guitarist messaged me. He said he was starting a new band and wanted to use our name, because it was \"his idea\" and he had \"the original logo\" he drew back then. He asked us to change our name by the end of the year.\n\nI told him no. We've used the name every week for eleven years, and he left five years ago. I said he's welcome to call his band anything else, and we'd even share his first gig on our page.\n\nHe said he could \"make this official\" and that he'd talked to a lawyer. Then he offered to let us keep the name if we paid him $2,000.\n\nI talked to the rest of the band. Our singer said it might be easier to just pay him. Our bassist said that's blackmail.\n\nI asked a friend who works at a music venue, and she said that usually the people who keep using a band name, and building it up, have the stronger claim, but she's not a lawyer.\n\nThen last week, a club owner who books us called me, confused. He said a guy had called him claiming to be \"the real\" version of our band and asked for our Saturday slot. He'd used old photos from our page.\n\nI told the club owner the truth. Now the old guitarist says I'm \"trash-talking\" him and ruining his new start. Mutual friends from the old days are taking his side. One said, \"He was there first. You owe him something.\"\n\nI do feel a little bad. He was part of the beginning. But he walked away, and we kept going.\n\nI'm not paying $2,000 for a name we've used every weekend for eleven years.",
+ "premise": "Guitarist who quit the band five years ago claims the name was his idea, demands they change it or pay $2,000, and calls a club owner pretending to be the real band for their Saturday slot",
+ "closing": "So, am I the a-hole for keeping the name? Tell me in the comments.",
+ "youtube": {
+  "title": "Pay $2,000 or Change the Name",
+  "description": "Our former guitarist quit five years ago, and now he wants our band name back and says it was his idea. He asked for $2,000 to let us keep the band name we've used for eleven years.\n\nWhat's your verdict: NTA or YTA? Comment below.\n\nOriginal fiction written for this channel in the style of AITA posts. Gameplay footage is from an original runner game made for this channel.\n\n#aita #redditstories #storytime #shorts",
+  "tags": [
+   "aita",
+   "band",
+   "band name",
+   "music",
+   "drummer",
+   "bandmates",
+   "reddit stories",
+   "storytime",
+   "am i the a-hole",
+   "shorts"
+  ]
+ },
+ "review": {
+  "words": 444,
+  "title_panel": [
+   {
+    "title": "Pay $2,000 or Change the Name",
+    "chars": 29,
+    "score": 94,
+    "issues": [
+     [
+      "duplicate",
+      "thumbnail repeats the title on name - the thumbnail should say what the title does not"
+     ]
+    ],
+    "good": [
+     "29 characters, inside the 60-character desktop cut",
+     "carries a concrete figure (2,000)"
+    ],
+    "writer_rank": 2
+   },
+   {
+    "title": "He Left Five Years Ago",
+    "chars": 22,
+    "score": 94,
+    "issues": [
+     [
+      "no-number",
+      "no number, date or name - the most reliable single fix"
+     ]
+    ],
+    "good": [
+     "22 characters, inside the 60-character desktop cut",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 6
+   },
+   {
+    "title": "He Was There First, They Said",
+    "chars": 29,
+    "score": 94,
+    "issues": [
+     [
+      "no-number",
+      "no number, date or name - the most reliable single fix"
+     ]
+    ],
+    "good": [
+     "29 characters, inside the 60-character desktop cut",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 8
+   }
+  ],
+  "hook_panel": [
+   {
+    "hook": "AITA for refusing to give up our band's name after the guitarist who quit five years ago said it was his idea?",
+    "verdict": 40
+   },
+   {
+    "hook": "AITA for keeping our band name after the founding member who left demanded $2,000 to let us use it?",
+    "verdict": 42
+   },
+   {
+    "hook": "WIBTA if I told the club owner that our ex-guitarist's band isn't really us?",
+    "verdict": 36
+   }
+  ],
+  "search_queries": [
+   "who owns a band name",
+   "ex band member wants band name",
+   "band name dispute"
+  ]
+ }
+}

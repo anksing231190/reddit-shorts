@@ -1,0 +1,92 @@
+{
+ "post_title": "AITA for giving my son the same $20,000 for his wedding that I gave his sister, even though his wedding costs three times as much?",
+ "username": "equal_means_equal_dad",
+ "narrator": {
+  "gender": "male",
+  "age": 52
+ },
+ "body": "I (52M) have two kids. My daughter (28F) got married two years ago. She and her husband had a small wedding, about 60 people, in a park pavilion with a taco truck. My wife and I gave them $20,000. They spent about $14,000 on the wedding and put the rest toward their first apartment.\n\nMy son (26M) got engaged this summer. When he told us, I said what I'd always said: we'll give you $20,000, the same as your sister, and you can spend it however you like.\n\nLast month he and his fiancee (25F) came over for dinner and showed us their plans. The venue is a country club. There will be about 300 guests, a live band, a sit-down dinner and a fireworks send-off. The estimated total is $62,000.\n\nHer parents are giving $15,000. They asked us to cover \"the rest,\" which is around $40,000 after their own savings.\n\nI said we'd give the $20,000 we promised. My son looked confused. He said they'd assumed \"the same\" meant the same share of the wedding, like we paid for most of his sister's.\n\nI explained that we didn't pay for \"most\" of his sister's wedding. We gave her a fixed amount, and she chose to have a small wedding and keep the rest. He can do the same.\n\nHis fiancee said that wasn't fair, because his sister \"chose cheap\" and shouldn't set the limit for everyone. She said a big wedding is important to her family, and that her parents would be embarrassed by a small one.\n\nI told her that's a fair thing to want, but it's not my responsibility to pay for her parents' expectations.\n\nMy son got upset. He said we've always treated his sister better. He brought up that we paid for her car in college. I pointed out that we paid for his car too. He said his sister's was nicer.\n\nThen my wife quietly told me later that she'd be willing to give an extra $10,000 \"to keep the peace.\" I said if we do that, we owe our daughter $10,000 too, and we don't have $20,000 extra.\n\nMy daughter found out about the argument. She said she doesn't want any extra money, and that she's a little hurt her brother called her wedding \"cheap.\"\n\nNow my son has barely spoken to me in three weeks. His fiancee has started saying \"our wedding budget\" to relatives in a way that makes it clear who she blames.\n\nI love my son. I want him to have a great day. But I also promised both my kids the same thing, and I meant it.",
+ "premise": "Dad gave daughter $20,000 for her small 60-guest wedding; son's 300-guest country club wedding costs $62,000 and the couple asks him to cover the rest; dad gives the same $20,000 and son says he favors his sister",
+ "closing": "So, am I the a-hole for keeping it equal? Tell me in the comments.",
+ "youtube": {
+  "title": "My Son's $62,000 Wedding Budget",
+  "description": "I gave my daughter $20,000 for her wedding, so I'm giving my son the same $20,000 for his wedding, even though his costs $62,000. His fiancee says equal should mean we pay the rest.\n\nWhat's your verdict: NTA or YTA? Comment below.\n\nOriginal fiction written for this channel in the style of AITA posts. Gameplay footage is from an original runner game made for this channel.\n\n#aita #redditstories #storytime #shorts",
+  "tags": [
+   "aita",
+   "wedding",
+   "wedding budget",
+   "son",
+   "fiancee",
+   "parents",
+   "reddit stories",
+   "family drama",
+   "am i the a-hole",
+   "storytime",
+   "shorts"
+  ]
+ },
+ "review": {
+  "words": 439,
+  "title_panel": [
+   {
+    "title": "My Son's $62,000 Wedding Budget",
+    "chars": 31,
+    "score": 100,
+    "issues": [],
+    "good": [
+     "31 characters, inside the 60-character desktop cut",
+     "carries a concrete figure (62,000)",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 1
+   },
+   {
+    "title": "I Gave Both Kids $20,000",
+    "chars": 24,
+    "score": 100,
+    "issues": [],
+    "good": [
+     "24 characters, inside the 60-character desktop cut",
+     "carries a concrete figure (20,000)",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 2
+   },
+   {
+    "title": "Same Money, Bigger Wedding",
+    "chars": 26,
+    "score": 94,
+    "issues": [
+     [
+      "no-number",
+      "no number, date or name - the most reliable single fix"
+     ]
+    ],
+    "good": [
+     "26 characters, inside the 60-character desktop cut",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 0
+   }
+  ],
+  "hook_panel": [
+   {
+    "hook": "AITA for giving my son the same $20,000 for his wedding that I gave his sister, even though his wedding costs three times as much?",
+    "verdict": 41
+   },
+   {
+    "hook": "AITA for refusing to pay more toward my son's 300-guest wedding than I paid for my daughter's small one?",
+    "verdict": 42
+   },
+   {
+    "hook": "WIBTA if I told my son's fiancee that equal means equal, not equal percentages?",
+    "verdict": 36
+   }
+  ],
+  "search_queries": [
+   "paying for son's wedding",
+   "wedding budget parents",
+   "giving kids equal money"
+  ]
+ }
+}
