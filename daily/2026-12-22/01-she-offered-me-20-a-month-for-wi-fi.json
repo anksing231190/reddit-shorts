@@ -1,0 +1,96 @@
+{
+ "post_title": "AITA for changing my Wi-Fi password after finding out my neighbor's whole family had been using it for a year?",
+ "username": "password_changed_twice",
+ "narrator": {
+  "gender": "female",
+  "age": 32
+ },
+ "body": "I (32F) work from home as a video editor. I pay for the fastest internet plan in our area, about $90 a month, because I upload huge files every day.\n\nFor most of this year my connection has been weirdly slow in the evenings. I called the company twice. They sent a technician, who found nothing wrong with the line. I even bought a new router.\n\nLast week I finally logged into the router settings and looked at the list of connected devices. There were fourteen. I live alone. I own a laptop, a phone and a TV.\n\nSome of the device names were things like \"Jaden's Tablet\" and \"Mia's Switch.\" My next-door neighbor (40F) has two kids named Jaden and Mia.\n\nI remembered that back in January, Jaden (12M) came over to return a package that was delivered to them by mistake. He asked if he could use my Wi-Fi to download a game update because theirs was down. I said sure and typed in the password for him. I didn't think about it again.\n\nApparently he gave it to the whole family, and they never stopped using it. Their TV, both parents' phones, a gaming console, even a smart doorbell.\n\nI changed the password that night. The next morning, my neighbor knocked on my door. She wasn't angry at first. She said their internet \"suddenly stopped working\" and asked if I'd changed my password, because the kids had homework.\n\nI told her what I found. I said I'd had no idea they'd been on it for a year, and that it had been slowing down my work.\n\nShe said they canceled their own internet back in February, \"since yours was working so well.\" She said she assumed I'd offered it to the whole family when I gave it to Jaden.\n\nI said I gave a 12-year-old the password for one game update.\n\nThen she asked for the new password. She said the kids need it for school, and that money is tight right now since her husband's hours were cut. She offered to pay me $20 a month.\n\nI said no. Even at $20 a month, I don't want six extra devices on a connection I need for my job. I gave her the number of a low-cost internet program for families that I found online.\n\nShe said, \"So you'd rather my kids fail than share something you're already paying for?\"\n\nNow her husband has stopped waving at me, and Mia left a sad note on my door asking why I don't like her anymore. That one really got to me.\n\nMy friend says I should ask them for half of the year's bill. My mom says I should have just taken the $20 and been a good neighbor.\n\nI honestly feel bad for the kids. But I didn't sign up to be their internet company.",
+ "premise": "Neighbor's family secretly used the narrator's Wi-Fi for a year after their 12-year-old was given the password for one game update; they canceled their own internet; narrator changed the password and refused $20 a month",
+ "closing": "So, am I the a-hole for changing my password? Tell me in the comments.",
+ "youtube": {
+  "title": "She Offered Me $20 a Month for Wi-Fi",
+  "description": "My neighbor's whole family used my Wi-Fi for a year after I gave her son the password once, and they even canceled their own internet. I changed my Wi-Fi password and now she says her kids need it for school.\n\nWhat's your verdict: NTA or YTA? Comment below.\n\nOriginal fiction written for this channel in the style of AITA posts. Gameplay footage is from an original runner game made for this channel.\n\n#aita #redditstories #storytime #shorts",
+  "tags": [
+   "aita",
+   "wifi password",
+   "neighbor",
+   "internet",
+   "neighbors",
+   "work from home",
+   "reddit stories",
+   "storytime",
+   "am i the a-hole",
+   "shorts"
+  ]
+ },
+ "review": {
+  "words": 478,
+  "title_panel": [
+   {
+    "title": "She Offered Me $20 a Month for Wi-Fi",
+    "chars": 36,
+    "score": 100,
+    "issues": [],
+    "good": [
+     "36 characters, inside the 60-character desktop cut",
+     "carries a concrete figure (20)",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 5
+   },
+   {
+    "title": "Is Sharing Wi-Fi Being a Good Neighbor?",
+    "chars": 39,
+    "score": 98,
+    "issues": [
+     [
+      "no-number",
+      "no number, date or name - the most reliable single fix"
+     ]
+    ],
+    "good": [
+     "39 characters, inside the 60-character desktop cut",
+     "open question in the title",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 9
+   },
+   {
+    "title": "I Gave a Kid My Wi-Fi Password Once",
+    "chars": 35,
+    "score": 94,
+    "issues": [
+     [
+      "no-number",
+      "no number, date or name - the most reliable single fix"
+     ]
+    ],
+    "good": [
+     "35 characters, inside the 60-character desktop cut",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 2
+   }
+  ],
+  "hook_panel": [
+   {
+    "hook": "AITA for changing my Wi-Fi password after finding out my neighbor's whole family had been using it for a year?",
+    "verdict": 36
+   },
+   {
+    "hook": "AITA for refusing to give my neighbor the new Wi-Fi password even though she says her kids need it for school?",
+    "verdict": 36
+   },
+   {
+    "hook": "WIBTA if I charged my neighbor for the year of Wi-Fi her family used without asking?",
+    "verdict": 37
+   }
+  ],
+  "search_queries": [
+   "neighbor using my wifi",
+   "changed wifi password",
+   "neighbor stealing internet"
+  ]
+ }
+}
