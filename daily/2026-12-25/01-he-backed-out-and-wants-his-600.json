@@ -1,0 +1,97 @@
+{
+ "post_title": "AITA for refusing to refund my friend's share of our beach house after he backed out two days before the trip?",
+ "username": "nonrefundable_friend",
+ "narrator": {
+  "gender": "male",
+  "age": 30
+ },
+ "body": "I (30M) organized a beach trip for New Year's with five friends. I booked a house for four nights, $3,600 total, so $600 each. The rental was nonrefundable after November 1. I told everyone that in the group chat, in capital letters, before anyone paid me. Everyone sent their $600 and said \"got it.\"\n\nTwo days before the trip, my friend (31M) texted me that he wasn't coming. His new girlfriend wanted him to spend New Year's with her family instead. He asked me to send back his $600 \"whenever is easy.\"\n\nI reminded him that the rental is nonrefundable and the money was already paid. I told him I'd happily pay him back if he found someone to take his spot, and I'd even help him look.\n\nHe said finding someone was my job, since I'm the organizer.\n\nI posted in a few group chats anyway, but two days before New Year's, nobody was free. The trip happened with five of us. We had a great time.\n\nWhen we got back, he messaged again asking for his money. I said it was gone, and that the rest of us didn't pay any less because he left. His share still covered his share of the house.\n\nHe disagreed. He said that since there were only five of us, we each got \"more house\" and should split his $600 back to him, $120 each.\n\nI told him that's not how it works. We didn't ask for more house. We would have been happy to have him there.\n\nThen he said something that changed the situation a bit. He said his girlfriend's family invitation was really about meeting her parents for the first time, and that he couldn't say no without hurting the relationship. He also told me money is tight, because he just paid a deposit on a new apartment.\n\nI do feel for him. But I also know that last year he backed out of a camping trip the week before and we covered his share of the campsite then too. Nobody asked him for it back.\n\nTwo of my friends now think we should each chip in $120 to keep the peace. The other two agree with me that it was nonrefundable, he knew it, and he chose to leave.\n\nHe's now telling mutual friends that I \"kept his money.\" Someone at a birthday party asked me about it like I'd stolen from him.\n\nI'm not rich. I don't want to be the guy who keeps a friend's money. But I also don't want to set a rule where you can back out at the last minute and everyone else pays for it.",
+ "premise": "Friend backs out of a nonrefundable $3,600 New Year's beach house two days before to meet his new girlfriend's parents; demands his $600 back or $120 from each friend; he also backed out of last year's camping trip",
+ "closing": "So, should I have refunded him? Am I the a-hole? Tell me in the comments.",
+ "youtube": {
+  "title": "He Backed Out and Wants His $600",
+  "description": "My friend backed out of our New Year's beach house trip two days before and wants a refund of his $600 share, even though the rental was nonrefundable. Now he's telling people I kept his money.\n\nWhat's your verdict: NTA or YTA? Comment below.\n\nOriginal fiction written for this channel in the style of AITA posts. Gameplay footage is from an original runner game made for this channel.\n\n#aita #redditstories #storytime #shorts",
+  "tags": [
+   "aita",
+   "friend",
+   "refund",
+   "beach house",
+   "trip",
+   "new year",
+   "reddit stories",
+   "storytime",
+   "am i the a-hole",
+   "shorts"
+  ]
+ },
+ "review": {
+  "words": 444,
+  "title_panel": [
+   {
+    "title": "He Backed Out and Wants His $600",
+    "chars": 32,
+    "score": 100,
+    "issues": [],
+    "good": [
+     "32 characters, inside the 60-character desktop cut",
+     "carries a concrete figure (600)",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 0
+   },
+   {
+    "title": "More House for Us, Less Money for Him?",
+    "chars": 38,
+    "score": 98,
+    "issues": [
+     [
+      "no-number",
+      "no number, date or name - the most reliable single fix"
+     ]
+    ],
+    "good": [
+     "38 characters, inside the 60-character desktop cut",
+     "open question in the title",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 3
+   },
+   {
+    "title": "Should We Split His Refund?",
+    "chars": 27,
+    "score": 98,
+    "issues": [
+     [
+      "no-number",
+      "no number, date or name - the most reliable single fix"
+     ]
+    ],
+    "good": [
+     "27 characters, inside the 60-character desktop cut",
+     "open question in the title",
+     "thumbnail and title carry different words"
+    ],
+    "writer_rank": 8
+   }
+  ],
+  "hook_panel": [
+   {
+    "hook": "AITA for refusing to refund my friend's share of our beach house after he backed out two days before the trip?",
+    "verdict": 42
+   },
+   {
+    "hook": "AITA for telling my friend he only gets his $600 back if he finds someone to take his spot?",
+    "verdict": 42
+   },
+   {
+    "hook": "WIBTA if I kept my friend's share of the rental since the rest of us had to cover it anyway?",
+    "verdict": 36
+   }
+  ],
+  "search_queries": [
+   "friend backed out of trip refund",
+   "nonrefundable rental",
+   "friend wants refund"
+  ]
+ }
+}
